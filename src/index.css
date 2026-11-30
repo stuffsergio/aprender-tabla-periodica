@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #1f2937;
+  --color-muted: #6b7280;
+  --color-surface: #ffffff;
+  --color-bg: #f8fafc;
+  --color-line: #e5e7eb;
+
+  --color-easy: #22c55e;
+  --color-easy-dark: #16a34a;
+  --color-medium: #f59e0b;
+  --color-medium-dark: #d97706;
+  --color-hard: #8b5cf6;
+  --color-hard-dark: #7c3aed;
+
+  --color-correct: #16a34a;
+  --color-correct-soft: #dcfce7;
+  --color-wrong: #e11d48;
+  --color-wrong-soft: #ffe4e6;
+
+  --color-metal: #bfdbfe;
+  --color-nonmetal: #fef08a;
+  --color-metalloid: #fed7aa;
+  --color-noble: #e9d5ff;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 2px;
+}

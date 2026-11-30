@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    image: tabla-periodica:latest
+    container_name: tabla-periodica
+    restart: unless-stopped
+    ports:
+      # Only reachable from the host: the VPS nginx proxies to it and terminates HTTPS.
+      # Use "80:80" instead if there is no nginx on the host.
+      - "127.0.0.1:8080:80"
